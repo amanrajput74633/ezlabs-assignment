@@ -1,0 +1,42 @@
+{
+	"info": {
+		"_postman_id": "37d323b3-1b40-492e-98a8-a3dc9b13c0d7",
+		"name": "EZ Works assignment",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "45929134",
+		"_collection_link": "https://aman-6041548.postman.co/workspace/YT-Postman~0526841e-113d-47ab-88b7-2feb82dc5918/collection/45929134-37d323b3-1b40-492e-98a8-a3dc9b13c0d7?action=share&source=collection_link&creator=45929134"
+	},
+	"item": [
+		{
+			"name": "https://vernanbackend.ezlab.in/api/contact-us/",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Test user\",\r\n  \"email\": \"testuser@gmail.com\",\r\n  \"phone\": \"908765498\",\r\n  \"message\": \"This is a message\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://vernanbackend.ezlab.in/api/contact-us/",
+					"protocol": "https",
+					"host": [
+						"vernanbackend",
+						"ezlab",
+						"in"
+					],
+					"path": [
+						"api",
+						"contact-us",
+						""
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
